@@ -6,9 +6,9 @@ public class TodoService
 
     public event EventHandler ItemAdded;
 
-    public async Task<bool> SaveAsync()
+    public Task<bool> SaveAsync()
     {
-        return true;
+        return Task.FromResult(true);
     }
 
     // Should store priority and sort items by priority
